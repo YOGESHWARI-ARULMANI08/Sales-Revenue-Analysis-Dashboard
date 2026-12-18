@@ -1,0 +1,8 @@
+SUBMISSION CHECKLIST
+[ ] Extract the ZIP file.
+[ ] Open the project folder in Command Prompt.
+[ ] Run: python -m pip install -r requirements.txt
+[ ] Run: python -m streamlit run app.py
+[ ] Confirm the dashboard opens in your browser.
+[ ] Capture a screenshot if required by the submission portal.
+[ ] Submit the ZIP file (and screenshot/report if separately requested).

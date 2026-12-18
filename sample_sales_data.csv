@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Sales
+ORD0001,2025-11-24,Headphones,Electronics,North,5,4512,22560
+ORD0002,2025-12-13,Webcam,Electronics,South,7,1020,7140
+ORD0003,2025-09-16,Webcam,Electronics,Central,4,11147,44588
+ORD0004,2025-05-23,Keyboard,Electronics,East,7,6074,42518
+ORD0005,2025-02-22,Monitor,Electronics,North,2,6381,12762
+ORD0006,2025-08-24,Monitor,Electronics,East,2,9544,19088
+ORD0007,2025-10-23,Office Chair,Furniture,North,1,8167,8167
+ORD0008,2025-04-30,Monitor,Electronics,East,5,7928,39640
+ORD0009,2025-04-18,T-Shirt,Clothing,West,3,969,2907
+ORD0010,2025-05-19,Bookshelf,Furniture,East,1,1751,1751
+ORD0011,2025-02-03,Bookshelf,Furniture,West,4,17058,68232
+ORD0012,2025-03-15,Jeans,Clothing,West,4,3359,13436
+ORD0013,2025-10-26,Marker Pack,Stationery,North,4,123,492
+ORD0014,2025-02-26,Desk,Furniture,Central,7,2781,19467
+ORD0015,2025-08-28,T-Shirt,Clothing,East,2,3448,6896
+ORD0016,2025-02-27,Sneakers,Clothing,East,3,3257,9771
+ORD0017,2025-09-14,Office Chair,Furniture,South,5,17335,86675
+ORD0018,2025-07-11,Office Chair,Furniture,East,6,1338,8028
+ORD0019,2025-05-03,Keyboard,Electronics,South,2,1903,3806
+ORD0020,2025-03-07,Pen Set,Stationery,South,5,582,2910
+ORD0021,2025-06-09,Marker Pack,Stationery,South,8,283,2264
+ORD0022,2025-02-02,T-Shirt,Clothing,North,4,329,1316
+ORD0023,2025-04-28,Headphones,Electronics,West,6,1660,9960
+ORD0024,2025-04-20,Lamp,Furniture,North,4,14038,56152
+ORD0025,2025-12-04,Marker Pack,Stationery,North,7,85,595
+ORD0026,2025-02-01,Marker Pack,Stationery,West,2,579,1158
+ORD0027,2025-03-13,Pen Set,Stationery,Central,5,483,2415
+ORD0028,2025-02-20,Webcam,Electronics,West,1,2028,2028
+ORD0029,2025-09-04,Lamp,Furniture,East,1,13118,13118
+ORD0030,2025-08-21,Sneakers,Clothing,North,8,1515,12120
+ORD0031,2025-10-24,Mouse,Electronics,South,1,1321,1321
+ORD0032,2025-01-30,Keyboard,Electronics,West,2,10249,20498
+ORD0033,2025-03-03,Office Chair,Furniture,South,2,17830,35660
+ORD0034,2025-12-09,Jeans,Clothing,East,5,3051,15255
+ORD0035,2025-08-23,T-Shirt,Clothing,South,1,600,600
+ORD0036,2025-09-17,Jeans,Clothing,South,6,1813,10878
+ORD0037,2025-08-13,T-Shirt,Clothing,North,5,850,4250
+ORD0038,2025-02-24,Bookshelf,Furniture,South,5,7601,38005
+ORD0039,2025-12-18,Sneakers,Clothing,East,5,2898,14490
+ORD0040,2025-01-23,Mouse,Electronics,West,3,10938,32814
+ORD0041,2025-10-10,Notebook,Stationery,East,2,66,132
+ORD0042,2025-10-26,Lamp,Furniture,East,3,10801,32403
+ORD0043,2025-04-18,Office Chair,Furniture,South,6,14016,84096
+ORD0044,2025-05-02,Desk,Furniture,West,7,6577,46039
+ORD0045,2025-12-09,Bookshelf,Furniture,West,3,4242,12726
+ORD0046,2025-04-24,Lamp,Furniture,South,6,8157,48942
+ORD0047,2025-07-24,Jacket,Clothing,West,2,2927,5854
+ORD0048,2025-12-14,T-Shirt,Clothing,North,2,2678,5356
+ORD0049,2025-02-25,Marker Pack,Stationery,Central,6,424,2544
+ORD0050,2025-04-08,T-Shirt,Clothing,South,7,2505,17535
+ORD0051,2025-07-06,Notebook,Stationery,East,6,157,942
+ORD0052,2025-09-17,Sneakers,Clothing,South,6,2570,15420
+ORD0053,2025-08-04,Pen Set,Stationery,South,5,323,1615
+ORD0054,2025-08-09,Sneakers,Clothing,South,8,2393,19144
+ORD0055,2025-12-04,Mouse,Electronics,South,6,2030,12180
+ORD0056,2025-04-12,Office Chair,Furniture,West,1,16269,16269
+ORD0057,2025-08-01,Lamp,Furniture,North,8,8694,69552
+ORD0058,2025-02-24,Pen Set,Stationery,Central,3,81,243
+ORD0059,2025-05-08,Monitor,Electronics,Central,3,8112,24336
+ORD0060,2025-09-16,Planner,Stationery,South,3,799,2397
+ORD0061,2025-11-23,Sneakers,Clothing,East,4,617,2468
+ORD0062,2025-05-01,Jacket,Clothing,South,6,866,5196
+ORD0063,2025-07-16,Desk,Furniture,West,2,14056,28112
+ORD0064,2025-08-01,Keyboard,Electronics,West,7,6881,48167
+ORD0065,2025-09-02,Mouse,Electronics,Central,5,6889,34445
+ORD0066,2025-11-05,Lamp,Furniture,West,4,14981,59924
+ORD0067,2025-06-22,Pen Set,Stationery,Central,8,636,5088
+ORD0068,2025-12-06,Headphones,Electronics,East,7,2723,19061
+ORD0069,2025-07-14,Jeans,Clothing,East,8,3417,27336
+ORD0070,2025-08-04,T-Shirt,Clothing,North,8,1733,13864
+ORD0071,2025-11-30,Headphones,Electronics,South,4,3766,15064
+ORD0072,2025-03-06,Notebook,Stationery,South,4,407,1628
+ORD0073,2025-11-07,Keyboard,Electronics,West,5,2271,11355
+ORD0074,2025-07-23,Office Chair,Furniture,North,4,10582,42328
+ORD0075,2025-10-17,Mouse,Electronics,East,7,11338,79366
+ORD0076,2025-01-07,Planner,Stationery,South,2,500,1000
+ORD0077,2025-08-11,Bookshelf,Furniture,East,8,14972,119776
+ORD0078,2025-06-15,Office Chair,Furniture,Central,5,8690,43450
+ORD0079,2025-11-09,Marker Pack,Stationery,South,1,529,529
+ORD0080,2025-07-01,Jacket,Clothing,Central,5,2576,12880
+ORD0081,2025-04-08,Keyboard,Electronics,West,7,8504,59528
+ORD0082,2025-08-18,Headphones,Electronics,East,5,4130,20650
+ORD0083,2025-12-06,Sneakers,Clothing,West,6,1741,10446
+ORD0084,2025-05-19,Jacket,Clothing,Central,4,1592,6368
+ORD0085,2025-12-20,Desk,Furniture,Central,4,9760,39040
+ORD0086,2025-11-02,T-Shirt,Clothing,East,4,1778,7112
+ORD0087,2025-01-08,Bookshelf,Furniture,West,1,10272,10272
+ORD0088,2025-02-22,Webcam,Electronics,South,5,8190,40950
+ORD0089,2025-01-27,Sneakers,Clothing,Central,2,2314,4628
+ORD0090,2025-11-19,Keyboard,Electronics,North,3,9721,29163
+ORD0091,2025-10-13,Pen Set,Stationery,West,7,632,4424
+ORD0092,2025-06-06,Webcam,Electronics,North,2,3904,7808
+ORD0093,2025-03-22,Desk,Furniture,Central,2,787,1574
+ORD0094,2025-08-29,T-Shirt,Clothing,North,4,3179,12716
+ORD0095,2025-12-18,Bookshelf,Furniture,South,4,4460,17840
+ORD0096,2025-05-17,Office Chair,Furniture,Central,1,10779,10779
+ORD0097,2025-05-28,Notebook,Stationery,East,8,442,3536
+ORD0098,2025-09-14,Planner,Stationery,East,2,782,1564
+ORD0099,2025-11-06,T-Shirt,Clothing,East,2,3432,6864
+ORD0100,2025-10-23,Keyboard,Electronics,Central,8,9002,72016
+ORD0101,2025-08-12,Notebook,Stationery,North,8,358,2864
+ORD0102,2025-03-24,Sneakers,Clothing,North,8,3415,27320
+ORD0103,2025-08-21,Mouse,Electronics,Central,5,5796,28980
+ORD0104,2025-01-01,Planner,Stationery,West,1,667,667
+ORD0105,2025-11-17,Notebook,Stationery,West,4,478,1912
+ORD0106,2025-03-04,Webcam,Electronics,Central,4,3094,12376
+ORD0107,2025-07-28,Keyboard,Electronics,West,2,8060,16120
+ORD0108,2025-05-30,Sneakers,Clothing,South,8,2170,17360
+ORD0109,2025-07-16,Desk,Furniture,East,2,14296,28592
+ORD0110,2025-01-02,Jacket,Clothing,East,8,2506,20048
+ORD0111,2025-06-20,Planner,Stationery,South,6,422,2532
+ORD0112,2025-07-30,Mouse,Electronics,South,8,6746,53968
+ORD0113,2025-09-11,Keyboard,Electronics,West,6,2144,12864
+ORD0114,2025-01-08,Lamp,Furniture,Central,3,16084,48252
+ORD0115,2025-12-21,Notebook,Stationery,West,6,671,4026
+ORD0116,2025-10-05,Webcam,Electronics,North,2,4346,8692
+ORD0117,2025-08-11,Headphones,Electronics,East,8,3225,25800
+ORD0118,2025-01-29,Jacket,Clothing,West,6,1300,7800
+ORD0119,2025-10-17,Desk,Furniture,South,3,13235,39705
+ORD0120,2025-09-12,Desk,Furniture,North,8,9022,72176
+ORD0121,2025-08-27,Jeans,Clothing,West,2,2706,5412
+ORD0122,2025-12-20,Sneakers,Clothing,South,5,2279,11395
+ORD0123,2025-07-15,Jacket,Clothing,Central,5,1424,7120
+ORD0124,2025-12-18,Webcam,Electronics,South,8,5189,41512
+ORD0125,2025-11-22,Bookshelf,Furniture,North,3,3883,11649
+ORD0126,2025-06-08,Notebook,Stationery,West,6,364,2184
+ORD0127,2025-03-31,Desk,Furniture,East,6,17142,102852
+ORD0128,2025-09-04,Jacket,Clothing,West,2,876,1752
+ORD0129,2025-10-13,T-Shirt,Clothing,West,7,2497,17479
+ORD0130,2025-07-08,Sneakers,Clothing,Central,6,2231,13386
+ORD0131,2025-10-15,Jeans,Clothing,West,2,3171,6342
+ORD0132,2025-03-01,Office Chair,Furniture,South,1,16842,16842
+ORD0133,2025-10-03,Lamp,Furniture,South,8,14433,115464
+ORD0134,2025-08-01,Monitor,Electronics,South,7,5083,35581
+ORD0135,2025-08-16,Pen Set,Stationery,East,6,690,4140
+ORD0136,2025-02-01,Marker Pack,Stationery,South,4,708,2832
+ORD0137,2025-11-25,Headphones,Electronics,North,6,4490,26940
+ORD0138,2025-10-11,Desk,Furniture,East,4,5535,22140
+ORD0139,2025-03-16,Bookshelf,Furniture,East,3,1544,4632
+ORD0140,2025-05-02,T-Shirt,Clothing,West,3,819,2457
+ORD0141,2025-09-27,Headphones,Electronics,North,8,7844,62752
+ORD0142,2025-08-20,Office Chair,Furniture,West,5,1720,8600
+ORD0143,2025-08-07,Monitor,Electronics,South,8,1704,13632
+ORD0144,2025-02-03,Bookshelf,Furniture,Central,6,10363,62178
+ORD0145,2025-08-09,Headphones,Electronics,East,4,7546,30184
+ORD0146,2025-08-21,Planner,Stationery,East,2,711,1422
+ORD0147,2025-07-11,Lamp,Furniture,North,2,3497,6994
+ORD0148,2025-07-10,Office Chair,Furniture,West,6,4705,28230
+ORD0149,2025-01-27,Jacket,Clothing,West,6,1171,7026
+ORD0150,2025-04-25,Mouse,Electronics,West,6,2382,14292
+ORD0151,2025-10-15,Webcam,Electronics,East,5,974,4870
+ORD0152,2025-06-23,T-Shirt,Clothing,North,3,585,1755
+ORD0153,2025-02-16,Lamp,Furniture,East,7,11870,83090
+ORD0154,2025-06-16,Headphones,Electronics,East,3,3079,9237
+ORD0155,2025-08-15,Planner,Stationery,North,8,554,4432
+ORD0156,2025-06-26,Notebook,Stationery,East,5,713,3565
+ORD0157,2025-01-24,Lamp,Furniture,South,1,7398,7398
+ORD0158,2025-05-11,Jacket,Clothing,South,2,3359,6718
+ORD0159,2025-03-08,Pen Set,Stationery,West,6,73,438
+ORD0160,2025-01-10,Notebook,Stationery,West,6,444,2664
+ORD0161,2025-05-29,Monitor,Electronics,East,1,5821,5821
+ORD0162,2025-02-15,Notebook,Stationery,West,4,110,440
+ORD0163,2025-06-08,Jeans,Clothing,North,6,2390,14340
+ORD0164,2025-09-29,Bookshelf,Furniture,South,6,5539,33234
+ORD0165,2025-05-12,Desk,Furniture,West,3,3169,9507
+ORD0166,2025-08-26,Marker Pack,Stationery,West,6,510,3060
+ORD0167,2025-11-20,Jacket,Clothing,West,1,603,603
+ORD0168,2025-08-20,Headphones,Electronics,Central,6,5203,31218
+ORD0169,2025-11-01,Planner,Stationery,West,1,649,649
+ORD0170,2025-09-14,Office Chair,Furniture,Central,8,11953,95624
+ORD0171,2025-11-27,Office Chair,Furniture,Central,4,15098,60392
+ORD0172,2025-03-23,Jacket,Clothing,Central,5,3472,17360
+ORD0173,2025-01-27,T-Shirt,Clothing,Central,6,1463,8778
+ORD0174,2025-03-18,T-Shirt,Clothing,West,3,2987,8961
+ORD0175,2025-03-08,Mouse,Electronics,Central,7,11042,77294
+ORD0176,2025-02-17,Marker Pack,Stationery,East,1,249,249
+ORD0177,2025-09-06,Desk,Furniture,Central,3,3228,9684
+ORD0178,2025-10-04,Mouse,Electronics,South,3,10285,30855
+ORD0179,2025-12-21,Lamp,Furniture,South,1,12637,12637
+ORD0180,2025-08-16,Sneakers,Clothing,South,4,1567,6268
+ORD0181,2025-07-08,Planner,Stationery,South,5,458,2290
+ORD0182,2025-04-13,Bookshelf,Furniture,North,1,16447,16447
+ORD0183,2025-12-31,Mouse,Electronics,South,2,3126,6252
+ORD0184,2025-08-12,Keyboard,Electronics,West,8,6227,49816
+ORD0185,2025-09-15,Jeans,Clothing,East,7,1219,8533
+ORD0186,2025-02-20,Jeans,Clothing,South,3,2235,6705
+ORD0187,2025-12-28,Planner,Stationery,South,1,250,250
+ORD0188,2025-10-08,Notebook,Stationery,South,5,78,390
+ORD0189,2025-08-03,Notebook,Stationery,Central,2,557,1114
+ORD0190,2025-05-04,Bookshelf,Furniture,West,7,12261,85827
+ORD0191,2025-04-06,Webcam,Electronics,Central,6,1608,9648
+ORD0192,2025-10-11,Monitor,Electronics,North,8,1213,9704
+ORD0193,2025-07-02,Mouse,Electronics,East,4,11265,45060
+ORD0194,2025-03-10,Mouse,Electronics,West,6,11031,66186
+ORD0195,2025-12-23,Pen Set,Stationery,South,3,330,990
+ORD0196,2025-01-23,Office Chair,Furniture,West,6,17588,105528
+ORD0197,2025-05-10,Keyboard,Electronics,East,5,6348,31740
+ORD0198,2025-03-05,Sneakers,Clothing,West,7,1688,11816
+ORD0199,2025-12-21,Marker Pack,Stationery,Central,5,470,2350
+ORD0200,2025-04-03,Jacket,Clothing,East,2,3007,6014
+ORD0201,2025-08-17,Pen Set,Stationery,East,8,774,6192
+ORD0202,2025-11-11,Marker Pack,Stationery,South,1,555,555
+ORD0203,2025-01-16,Lamp,Furniture,East,1,2903,2903
+ORD0204,2025-07-05,Notebook,Stationery,West,3,410,1230
+ORD0205,2025-02-09,Bookshelf,Furniture,North,7,9832,68824
+ORD0206,2025-04-06,Planner,Stationery,South,2,486,972
+ORD0207,2025-11-10,Sneakers,Clothing,South,4,603,2412
+ORD0208,2025-08-16,Mouse,Electronics,South,6,1563,9378
+ORD0209,2025-07-05,Office Chair,Furniture,East,4,8457,33828
+ORD0210,2025-10-11,Sneakers,Clothing,West,3,569,1707
+ORD0211,2025-09-03,Planner,Stationery,West,2,105,210
+ORD0212,2025-08-27,Jeans,Clothing,North,3,2359,7077
+ORD0213,2025-09-23,Bookshelf,Furniture,East,3,11272,33816
+ORD0214,2025-09-23,T-Shirt,Clothing,East,5,812,4060
+ORD0215,2025-11-11,Webcam,Electronics,Central,3,10196,30588
+ORD0216,2025-11-06,T-Shirt,Clothing,East,1,2927,2927
+ORD0217,2025-11-30,Lamp,Furniture,West,1,10191,10191
+ORD0218,2025-05-06,Marker Pack,Stationery,West,8,480,3840
+ORD0219,2025-09-05,Pen Set,Stationery,East,6,765,4590
+ORD0220,2025-06-26,Pen Set,Stationery,West,6,277,1662
+ORD0221,2025-03-04,Sneakers,Clothing,West,4,507,2028
+ORD0222,2025-11-12,Pen Set,Stationery,West,3,193,579
+ORD0223,2025-09-21,Planner,Stationery,Central,5,432,2160
+ORD0224,2025-08-23,Desk,Furniture,Central,6,2356,14136
+ORD0225,2025-12-01,Marker Pack,Stationery,East,1,300,300
+ORD0226,2025-07-26,T-Shirt,Clothing,East,7,1784,12488
+ORD0227,2025-02-07,Planner,Stationery,West,5,129,645
+ORD0228,2025-07-11,Jacket,Clothing,North,3,1944,5832
+ORD0229,2025-01-24,Keyboard,Electronics,Central,6,8261,49566
+ORD0230,2025-09-21,Bookshelf,Furniture,East,6,13576,81456
+ORD0231,2025-10-31,Sneakers,Clothing,North,5,1808,9040
+ORD0232,2025-08-02,T-Shirt,Clothing,Central,8,3254,26032
+ORD0233,2025-09-03,Lamp,Furniture,North,3,8636,25908
+ORD0234,2025-04-08,Monitor,Electronics,South,6,7361,44166
+ORD0235,2025-07-30,Notebook,Stationery,West,3,362,1086
+ORD0236,2025-09-27,Marker Pack,Stationery,East,3,392,1176
+ORD0237,2025-11-09,Pen Set,Stationery,East,4,334,1336
+ORD0238,2025-12-27,Lamp,Furniture,East,6,12129,72774
+ORD0239,2025-05-28,Webcam,Electronics,East,7,6964,48748
+ORD0240,2025-01-22,T-Shirt,Clothing,South,6,3361,20166
+ORD0241,2025-04-14,Jacket,Clothing,Central,3,1293,3879
+ORD0242,2025-04-26,Office Chair,Furniture,North,2,11523,23046
+ORD0243,2025-12-15,Office Chair,Furniture,South,3,16287,48861
+ORD0244,2025-05-28,Jacket,Clothing,North,1,2491,2491
+ORD0245,2025-03-31,Pen Set,Stationery,East,1,796,796
+ORD0246,2025-01-20,Mouse,Electronics,Central,2,5989,11978
+ORD0247,2025-09-26,Pen Set,Stationery,South,8,368,2944
+ORD0248,2025-08-23,Jeans,Clothing,South,1,2625,2625
+ORD0249,2025-03-31,Planner,Stationery,South,6,127,762
+ORD0250,2025-03-13,Marker Pack,Stationery,West,4,271,1084
+ORD0251,2025-05-17,Jacket,Clothing,North,1,3137,3137
+ORD0252,2025-12-08,Monitor,Electronics,East,5,3116,15580
+ORD0253,2025-12-20,Mouse,Electronics,West,6,10570,63420
+ORD0254,2025-03-20,Marker Pack,Stationery,South,7,580,4060
+ORD0255,2025-05-07,Webcam,Electronics,North,8,9153,73224
+ORD0256,2025-02-01,Desk,Furniture,South,3,17750,53250
+ORD0257,2025-10-26,Notebook,Stationery,West,8,555,4440
+ORD0258,2025-08-22,Webcam,Electronics,West,8,11522,92176
+ORD0259,2025-05-11,Keyboard,Electronics,North,2,1242,2484
+ORD0260,2025-10-05,Headphones,Electronics,South,8,1019,8152
+ORD0261,2025-11-25,Marker Pack,Stationery,Central,7,112,784
+ORD0262,2025-03-10,T-Shirt,Clothing,South,3,2466,7398
+ORD0263,2025-01-02,Mouse,Electronics,South,8,11534,92272
+ORD0264,2025-05-07,Marker Pack,Stationery,North,3,145,435
+ORD0265,2025-12-05,Notebook,Stationery,North,4,638,2552
+ORD0266,2025-08-17,Keyboard,Electronics,South,1,7090,7090
+ORD0267,2025-01-29,Bookshelf,Furniture,East,4,11149,44596
+ORD0268,2025-05-02,Jeans,Clothing,Central,4,1427,5708
+ORD0269,2025-10-30,Lamp,Furniture,West,8,11985,95880
+ORD0270,2025-09-26,Sneakers,Clothing,Central,7,1841,12887
+ORD0271,2025-08-31,Desk,Furniture,West,5,15872,79360
+ORD0272,2025-08-02,Lamp,Furniture,North,4,7362,29448
+ORD0273,2025-08-19,T-Shirt,Clothing,Central,4,1844,7376
+ORD0274,2025-11-05,Headphones,Electronics,East,4,10126,40504
+ORD0275,2025-06-05,Keyboard,Electronics,Central,4,2422,9688
+ORD0276,2025-12-27,Lamp,Furniture,West,4,11238,44952
+ORD0277,2025-08-27,Jacket,Clothing,North,5,2336,11680
+ORD0278,2025-08-29,Jeans,Clothing,South,6,487,2922
+ORD0279,2025-03-16,Mouse,Electronics,South,7,5336,37352
+ORD0280,2025-07-14,Lamp,Furniture,West,6,16711,100266
+ORD0281,2025-08-24,Bookshelf,Furniture,North,3,16701,50103
+ORD0282,2025-09-26,Headphones,Electronics,South,1,604,604
+ORD0283,2025-02-04,Office Chair,Furniture,Central,4,15642,62568
+ORD0284,2025-11-23,Planner,Stationery,Central,1,47,47
+ORD0285,2025-05-21,T-Shirt,Clothing,South,7,694,4858
+ORD0286,2025-05-04,Bookshelf,Furniture,West,6,13705,82230
+ORD0287,2025-08-24,Desk,Furniture,North,5,3341,16705
+ORD0288,2025-02-17,Planner,Stationery,North,7,682,4774
+ORD0289,2025-12-26,Office Chair,Furniture,Central,8,11555,92440
+ORD0290,2025-01-22,Desk,Furniture,East,8,2225,17800
+ORD0291,2025-10-06,Keyboard,Electronics,West,6,756,4536
+ORD0292,2025-02-09,Jeans,Clothing,East,4,3073,12292
+ORD0293,2025-07-16,Office Chair,Furniture,North,6,3900,23400
+ORD0294,2025-06-24,Marker Pack,Stationery,South,1,532,532
+ORD0295,2025-07-02,Planner,Stationery,East,3,663,1989
+ORD0296,2025-05-07,Headphones,Electronics,South,5,3026,15130
+ORD0297,2025-07-19,Jacket,Clothing,East,2,1562,3124
+ORD0298,2025-05-19,Keyboard,Electronics,Central,2,3570,7140
+ORD0299,2025-09-20,Notebook,Stationery,Central,1,125,125
+ORD0300,2025-11-03,Sneakers,Clothing,Central,1,1888,1888
